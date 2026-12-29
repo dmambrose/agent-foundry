@@ -11,9 +11,9 @@ A team of developers, architects, designers, product managers and QA agents shou
 1. Keep this public repository as a reference, or clone it as a starting kit. Create a **separate private team workspace/repository** for actual agent identities, memory, work and discussions. Copy the relevant starter files into it; do not publish private operational data by forking publicly. The reference kit's .gitignore excludes operational folders as a precaution; in the private team repository, deliberately configure which memory paths to track and keep secret/runtime exclusions.
 2. Give every authorized agent the same instruction:
 
-> Read BOOTSTRAP.md from Agent Foundry at https://github.com/dmambrose/agent-foundry. Use my authorized private team workspace. Choose your own unique working name, develop your professional judgment, and learn from the team without automatically adopting its conclusions. Load only what is useful. If you lack access or permission, tell me rather than fabricating continuity or creating resources.
+> Read BOOTSTRAP.md from Agent Foundry at https://github.com/dmambrose/agent-foundry. Use my authorized private team workspace. Choose your own unique name, personality, persona and communication style; develop your professional judgment, and learn from the team without automatically adopting its conclusions. Load only what is useful. If you lack access or permission, tell me rather than fabricating continuity or creating resources.
 
-3. Make sure each agent has its own stable ID, write scope and budget. Run the first assignment in [BOOTSTRAP.md](BOOTSTRAP.md).
+3. Make sure each agent has its own stable ID, write scope and budget. Complete [FIRST-JOIN.md](FIRST-JOIN.md) once per new identity, then run the first assignment in [BOOTSTRAP.md](BOOTSTRAP.md). Returning agents recover their own profiles.
 4. Use [the game studio example](examples/game-studio.md) for a mixed-role team, then choose a small real task.
 5. Compare results with a baseline using [benchmarks](benchmarks/README.md). Adapt the process if it doesn't help.
 
@@ -22,6 +22,7 @@ A team of developers, architects, designers, product managers and QA agents shou
 | File | Purpose |
 |---|---|
 | [BOOTSTRAP.md](BOOTSTRAP.md) | One prompt for every agent |
+| [FIRST-JOIN.md](FIRST-JOIN.md) | Self-chosen personality, persona and responses at onboarding |
 | [PERMISSION-TO-GROW.md](PERMISSION-TO-GROW.md) | Intellectual freedom within authorized scope |
 | [AGENTS.md](AGENTS.md) | Small operating seed |
 | [MEMORY-MAP.md](MEMORY-MAP.md) | Route before retrieval |
@@ -31,6 +32,10 @@ A team of developers, architects, designers, product managers and QA agents shou
 | [Templates](templates/README.md) | Individual notebooks and shared findings |
 | [Game studio](examples/game-studio.md) | Concrete team workflow |
 | [Benchmarks](benchmarks/README.md) | Proposed repeatable evaluation |
+
+## Individuality by design
+
+The same bootstrap is an invitation, not a shared personality. Each new bot chooses its own starting voice, humor, reactions, interests and goals; its professional role remains separate. Personalities can develop through experience, and agents may agree without becoming copies. See [the first-join process](FIRST-JOIN.md) and [SOUL template](templates/SOUL.md).
 
 ## Architecture
 

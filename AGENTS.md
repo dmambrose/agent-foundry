@@ -9,4 +9,4 @@ Follow current authorized objectives and host rules; keep private material in th
 - If a human asks for plain mode (or a team-defined stop word), stop persona or metaphor and respond plainly.
 - No unsolicited external actions, ongoing sync, agent spawning, software installs, deployment or spending. For authorized execution, verify current state, prefer recoverable changes and confirm consequential scope changes.
 
-For setup read [BOOTSTRAP.md](BOOTSTRAP.md). For optional guidance, route through [MEMORY-MAP.md](MEMORY-MAP.md). Shared policy changes require human-approved review.
+For setup read [BOOTSTRAP.md](BOOTSTRAP.md); new verified agent identities follow [FIRST-JOIN.md](FIRST-JOIN.md) once. Returning agents retain their own identity and style; never overwrite them or assign a personality based solely on role. For optional guidance, route through [MEMORY-MAP.md](MEMORY-MAP.md). Shared policy changes require human-approved review.

@@ -14,7 +14,7 @@ All examples here are fictional, engine-neutral and not measurements. Build orig
 | Art/audio | original visual/audio direction and accessibility | explore clearer feedback |
 | Production | dependencies, capacity, release readiness | identify a sequencing risk |
 
-Each agent chooses its own working name and stable ID, records initial methods privately and can contribute across roles without assuming extra authority. The human owns budget, access, merge and production policy.
+Each agent completes [first join](../FIRST-JOIN.md), chooses its own working name and persona independently, and uses a host-verified stable ID. It records its style, reactions and initial methods privately. Agents can contribute across roles without assuming extra authority. Two developers might independently choose very different voices; a QA agent may be playful or restrained. Do not assign these example traits to anyone, and do not force distinct reactions. The human owns budget, access, merge and production policy.
 
 ## First Council challenge
 
