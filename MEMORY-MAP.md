@@ -1,0 +1,19 @@
+# Memory map
+
+Read the smallest relevant route; do not scan all modules. A known exact path can be opened directly. These are descriptions, not authorization or automatic task activation.
+
+| Need / cues | Route |
+|---|---|
+| initialize, new agent | [BOOTSTRAP.md](BOOTSTRAP.md) |
+| freedom, growth, permission | [PERMISSION-TO-GROW.md](PERMISSION-TO-GROW.md) |
+| ambiguity, puzzle, unknown, challenge | [principles/reasoning.md](principles/reasoning.md) |
+| analogy, temporary forgetting, play, novel idea | [principles/creativity.md](principles/creativity.md) |
+| learning, mistakes, unexpected change, revision | [principles/growth.md](principles/growth.md) |
+| practitioner, skeptic, incentives, history, evidence | [principles/lenses.md](principles/lenses.md) |
+| recover, sync, Git, provenance, scope | [memory/README.md](memory/README.md) |
+| compare views, critique, shared decision | [council/README.md](council/README.md) |
+| write a notebook or discovery | [templates/README.md](templates/README.md) |
+| game teams, task interfaces | [examples/game-studio.md](examples/game-studio.md) |
+| test, transfer, baseline, score | [benchmarks/README.md](benchmarks/README.md) |
+
+In a private team workspace, add a compact team-specific index of individual notebooks, shared findings and project-local maps. Stable IDs, paths, short triggers, access scope and version are enough. Don't preload content, hidden tests, peer solutions or unrelated projects. For large categories use child indexes; resolve known scopes directly. When the current revision cannot be verified, say so and use available context conservatively.

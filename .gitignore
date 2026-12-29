@@ -1,0 +1,17 @@
+# Local runtime state and credentials (not a security boundary)
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.local
+.runtime/
+.private/
+*.log
+agents/
+projects/
+shared/
+ideas/
+council/independent/
+council/revisions/
+benchmarks/results/
