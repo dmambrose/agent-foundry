@@ -15,3 +15,9 @@ ideas/
 council/independent/
 council/revisions/
 benchmarks/results/
+
+# Reference implementation state and Python cache
+.foundry/
+local-private/
+__pycache__/
+*.py[cod]

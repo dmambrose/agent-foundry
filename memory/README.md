@@ -1,6 +1,6 @@
 # Versioned, lazy-loaded memory
 
-Use an authorized private team repository for operational memory; this public kit is not that repository. Configure the private repository to track its approved notebooks and shared records; the public kit's ignore rules intentionally exclude those directories.
+Use an authorized private team repository for operational memory; this public kit is not that repository. Configure the private repository to track its approved notebooks and shared records using [private.gitignore](../runtime/private.gitignore) or the local [reference controller](../runtime/README.md). The public kit's ignore rules intentionally exclude operational directories.
 
 ## Minimal recovery pointer
 
@@ -22,16 +22,18 @@ Keep this pointer with the runner or user-provided context. On routine tasks, lo
 
 Example commands for an existing authorized Git checkout (network access and authentication required):
 ```sh
-git fetch origin main
-git rev-parse origin/main
-git diff --name-status "$LAST_REVIEWED" origin/main
+git fetch origin refs/heads/main
+PINNED_SHA=$(git rev-parse --verify 'FETCH_HEAD^{commit}')
+# If a verified LAST_REVIEWED exists:
+git diff --name-status "$LAST_REVIEWED" "$PINNED_SHA" --
 git show "$PINNED_SHA:shared/decisions/example.md"
 ```
-Set LAST_REVIEWED and PINNED_SHA to actual verified revisions; skip diff if there is no comparable baseline. For connector-only agents use equivalent ref, compare and file-at-revision tools. A scheduler is optional, separate and must be authorized.
+Use a dedicated authorized checkout for the fetch and pin, not one used concurrently by other processes. LAST_REVIEWED must be an actual verified commit available in the checkout; skip the diff on a missing/invalid baseline and retrieve the smallest relevant scope. If history diverged, do not infer continuity from chronology alone. Compare and read using the same pinned SHA. For connector-only agents use equivalent ref, compare and file-at-revision tools. A scheduler is optional, separate and must be authorized.
 
 ## Separate scopes
 
 - Individual notebooks: owned by verified agent ID; no importing another agent's identity or unseen memories.
+- Human communication preferences: private, separately scoped by verified human and agent; store only explicit or confirmed practical preferences. Use [USER.md](../templates/USER.md) and never include these in shared Git history.
 - Shared records: reusable, bounded findings and approved decisions; evidence, not automatic identity changes.
 - Projects: constraints, code, work state and deliverables separated by project.
 - Ideas: exploratory seeds, not assigned work. No activation by link.

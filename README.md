@@ -8,7 +8,7 @@ A team of developers, architects, designers, product managers and QA agents shou
 
 ## Start here
 
-1. Keep this public repository as a reference, or clone it as a starting kit. Create a **separate private team workspace/repository** for actual agent identities, memory, work and discussions. Copy the relevant starter files into it; do not publish private operational data by forking publicly. The reference kit's .gitignore excludes operational folders as a precaution; in the private team repository, deliberately configure which memory paths to track and keep secret/runtime exclusions.
+1. Keep this public repository as a reference, or clone it as a starting kit. Create a **separate private team workspace/repository** for actual agent identities, memory, work and discussions. Copy the relevant starter files into it; do not publish private operational data by forking publicly. The reference kit's .gitignore excludes operational folders as a precaution. Use the [private workspace ignore configuration](runtime/private.gitignore) in a separate private repo, or initialize via the [controller](runtime/README.md). Never copy the public ignore file over the private configuration.
 2. Give every authorized agent the same instruction:
 
 > Read BOOTSTRAP.md from Agent Foundry at https://github.com/dmambrose/agent-foundry. Use my authorized private team workspace. Choose your own unique name, personality, persona and communication style; develop your professional judgment, and learn from the team without automatically adopting its conclusions. Load only what is useful. If you lack access or permission, tell me rather than fabricating continuity or creating resources.
@@ -16,6 +16,10 @@ A team of developers, architects, designers, product managers and QA agents shou
 3. Make sure each agent has its own stable ID, write scope and budget. Complete [FIRST-JOIN.md](FIRST-JOIN.md) once per new identity, then run the first assignment in [BOOTSTRAP.md](BOOTSTRAP.md). Returning agents recover their own profiles.
 4. Use [the game studio example](examples/game-studio.md) for a mixed-role team, then choose a small real task.
 5. Compare results with a baseline using [benchmarks](benchmarks/README.md). Adapt the process if it doesn't help.
+
+## Local reference implementation
+
+Use [runtime/README.md](runtime/README.md) for a standard-library Python controller that reserves names, persists onboarding completion, recovers individual profiles and stores user-confirmed communication preferences in local scoped records. It is a trusted-controller prototype, not an agent orchestrator or security boundary. Run the regression suite before integrating. The [four-agent synthetic pilot](benchmarks/pilots/001-independent-onboarding.md) found initial name collisions and convergent proposals; unique labels alone do not establish diverse judgment.
 
 ## What you get
 
@@ -34,7 +38,8 @@ A team of developers, architects, designers, product managers and QA agents shou
 | [Council](council/README.md) | Independent contribution and critique |
 | [Templates](templates/README.md) | Individual notebooks and shared findings |
 | [Game studio](examples/game-studio.md) | Concrete team workflow |
-| [Benchmarks](benchmarks/README.md) | Proposed repeatable evaluation |
+| [Benchmarks](benchmarks/README.md) | Proposed repeatable evaluation and documented pilot |
+| [Reference controller](runtime/README.md) | Local onboarding and recovery prototype |
 
 ## Individuality by design
 

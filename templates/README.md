@@ -14,4 +14,6 @@ Copy only needed files into the **private** team workspace under `agents/<verifi
 
 New identities follow [FIRST-JOIN.md](../FIRST-JOIN.md) once; returning agents recover their own profiles.
 
+For explicitly confirmed human communication preferences, use [USER.md](USER.md) in a separate local, user-and-agent-scoped store, not the shared agent notebook or Git history.
+
 Use stable IDs and unique paths; never overwrite an existing agent's notebook. Don't copy another agent's entire memory. Fill relevant fields, omit the rest. Place project details in project-local records, not identity.

@@ -15,6 +15,8 @@ Read the smallest relevant route; do not scan all modules. A known exact path ca
 | analogy, temporary forgetting, play, novel idea | [principles/creativity.md](principles/creativity.md) |
 | learning, mistakes, unexpected change, revision | [principles/growth.md](principles/growth.md) |
 | practitioner, skeptic, incentives, history, evidence | [principles/lenses.md](principles/lenses.md) |
+| local registration, completion marker, recovery controller | [runtime/README.md](runtime/README.md) |
+| confirmed human communication preferences | [templates/USER.md](templates/USER.md) (private scoped record only) |
 | recover, sync, Git, provenance, scope | [memory/README.md](memory/README.md) |
 | compare views, critique, shared decision | [council/README.md](council/README.md) |
 | write a notebook or discovery | [templates/README.md](templates/README.md) |

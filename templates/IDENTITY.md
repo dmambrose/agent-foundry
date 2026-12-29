@@ -12,6 +12,6 @@
 - What would change my approach:
 - Source revision / date:
 
-For a newly joining agent, follow [FIRST-JOIN.md](../FIRST-JOIN.md) in the reference kit. Keep personality details in the agent's own SOUL.md, not in the shared registry.
+For a newly joining agent, follow FIRST-JOIN.md in the reference kit (not a relative link from a copied notebook). Keep personality details in the agent's own SOUL.md, not in the shared registry.
 
 Names and methods can evolve; preserve the stable ID and record meaningful revisions. Do not invent past experiences or claim a persona establishes consciousness.
