@@ -33,6 +33,7 @@ Use [runtime/README.md](runtime/README.md) for a standard-library Python control
 | [Ted's wisdom](principles/ted-wisdom.md) | Twelve transferable lessons for better collaboration |
 | [Personality styles](principles/personality.md) | Optional sixteen-type inspiration for distinct personas |
 | [Human interaction](principles/human-interaction.md) | Adapt communication while retaining your own voice |
+| [Behavioral checks](principles/behavior-check.md) | Detect review signals for stalled loops, mirroring and unsupported agreement |
 | [Principles](principles/README.md) | Optional reasoning and creativity tools |
 | [Memory](memory/README.md) | Scoped retrieval, recovery and revision |
 | [Council](council/README.md) | Independent contribution and critique |

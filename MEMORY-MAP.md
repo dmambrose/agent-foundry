@@ -13,6 +13,7 @@ Read the smallest relevant route; do not scan all modules. A known exact path ca
 | freedom, growth, permission | [PERMISSION-TO-GROW.md](PERMISSION-TO-GROW.md) |
 | ambiguity, puzzle, unknown, challenge | [principles/reasoning.md](principles/reasoning.md) |
 | analogy, temporary forgetting, play, novel idea | [principles/creativity.md](principles/creativity.md) |
+| looping, stalled progress, mirroring, unsupported agreement | [principles/behavior-check.md](principles/behavior-check.md) |
 | learning, mistakes, unexpected change, revision | [principles/growth.md](principles/growth.md) |
 | practitioner, skeptic, incentives, history, evidence | [principles/lenses.md](principles/lenses.md) |
 | local registration, completion marker, recovery controller | [runtime/README.md](runtime/README.md) |

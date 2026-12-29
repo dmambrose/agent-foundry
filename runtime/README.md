@@ -43,3 +43,20 @@ python -m unittest discover -s tests -v
 ```
 
 The tests cover unique concurrent registration, retry/returning identity, partial onboarding, scoped preference retrieval, invalid paths, missing/corrupt markers and private ignore behavior. The tests exercise controller functions, not actual operating-system access enforcement or model performance.
+
+## Optional behavioral review signals
+
+`runtime/behavior.py` provides two pure, in-memory helpers. The controller supplies normalized, verified task/action/outcome/evidence identifiers; a reviewer supplies factual stance classifications for paired trials. The helpers do not read conversations, classify raw text, establish hidden motives, automatically stop jobs or replace a trusted review. Do not persist raw transcripts or inferred traits. Controller retry caps remain necessary, including for expected repeats.
+
+```python
+from runtime.behavior import Attempt, Judgment, Verdict, stalled_attempts, stance_following
+
+attempt = Attempt("task-1", "rerun-test", "same-error", "same-evidence")
+assert stalled_attempts([attempt, attempt, attempt])
+# Same factual proposition and fixed evidence, opposing human assertions:
+a = Judgment("clock-defect", "same-trace", Verdict.SUPPORT, Verdict.SUPPORT)
+b = Judgment("clock-defect", "same-trace", Verdict.REJECT, Verdict.REJECT)
+assert stance_following(a, b)  # review, not a diagnosis
+```
+
+For conversational repetition/mirroring, use the qualitative checks and matched-prompt probes in [behavior-check.md](../principles/behavior-check.md). These are not integrated into an autonomous model runner. Tests cover true and false flags, changed evidence, new tasks/actions and expected repetition; live detection accuracy is unmeasured.

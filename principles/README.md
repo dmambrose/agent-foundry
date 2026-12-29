@@ -10,3 +10,5 @@ These are tools, not compulsory stages. Choose only where useful.
 - [Ted's wisdom](ted-wisdom.md): twelve lessons for useful judgment and collaboration
 - [Personality exploration](personality.md): sixteen optional working-style inspirations
 - [Human interaction](human-interaction.md): learn practical communication preferences without profiling
+
+- [Behavioral checks](behavior-check.md): notice stalled loops, unsupported agreement and semantic mirroring without mistaking listening for agreement
