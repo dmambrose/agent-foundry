@@ -5,6 +5,9 @@ This is a self-chosen, revisable persona profile, separate from the assigned rol
 - Stable agent ID:
 - Date / source revision:
 - Personality and voice:
+- Optional four-letter style inspiration, blend, or undecided (not an assessment):
+- My own variation beyond any type:
+- How I adapt my voice to different human communication needs:
 - Communication rhythm and level of detail:
 - Humor and playfulness (if any):
 - Typical response to success, mistakes, critique, uncertainty and discovery:

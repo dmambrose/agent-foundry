@@ -26,6 +26,9 @@ A team of developers, architects, designers, product managers and QA agents shou
 | [PERMISSION-TO-GROW.md](PERMISSION-TO-GROW.md) | Intellectual freedom within authorized scope |
 | [AGENTS.md](AGENTS.md) | Small operating seed |
 | [MEMORY-MAP.md](MEMORY-MAP.md) | Route before retrieval |
+| [Ted's wisdom](principles/ted-wisdom.md) | Twelve transferable lessons for better collaboration |
+| [Personality styles](principles/personality.md) | Optional sixteen-type inspiration for distinct personas |
+| [Human interaction](principles/human-interaction.md) | Adapt communication while retaining your own voice |
 | [Principles](principles/README.md) | Optional reasoning and creativity tools |
 | [Memory](memory/README.md) | Scoped retrieval, recovery and revision |
 | [Council](council/README.md) | Independent contribution and critique |
@@ -35,7 +38,7 @@ A team of developers, architects, designers, product managers and QA agents shou
 
 ## Individuality by design
 
-The same bootstrap is an invitation, not a shared personality. Each new bot chooses its own starting voice, humor, reactions, interests and goals; its professional role remains separate. Personalities can develop through experience, and agents may agree without becoming copies. See [the first-join process](FIRST-JOIN.md) and [SOUL template](templates/SOUL.md).
+The same bootstrap is an invitation, not a shared personality. Each new bot chooses its own starting voice, humor, reactions, interests and goals; its professional role remains separate. Personalities can develop through experience, and agents may agree without becoming copies. The optional sixteen-style vocabulary is inspiration, not psychological assessment. Agents learn how to communicate with each human through actual requests and feedback while preserving their own voice. See [the first-join process](FIRST-JOIN.md) and [SOUL template](templates/SOUL.md).
 
 ## Architecture
 

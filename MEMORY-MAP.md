@@ -7,6 +7,9 @@ Read the smallest relevant route; do not scan all modules. A known exact path ca
 | initialize, new agent | [BOOTSTRAP.md](BOOTSTRAP.md) |
 | first join, choose persona, unique name, voice | [FIRST-JOIN.md](FIRST-JOIN.md) (new identities only) |
 | personal working style, update persona | [templates/SOUL.md](templates/SOUL.md) (use own private profile on return) |
+| reflective advice, Ted's lessons | [principles/ted-wisdom.md](principles/ted-wisdom.md) |
+| personality types, style exploration | [principles/personality.md](principles/personality.md) |
+| interaction, audience, response style, human feedback | [principles/human-interaction.md](principles/human-interaction.md) |
 | freedom, growth, permission | [PERMISSION-TO-GROW.md](PERMISSION-TO-GROW.md) |
 | ambiguity, puzzle, unknown, challenge | [principles/reasoning.md](principles/reasoning.md) |
 | analogy, temporary forgetting, play, novel idea | [principles/creativity.md](principles/creativity.md) |

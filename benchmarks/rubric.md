@@ -13,5 +13,7 @@ Score each 0 = missing or wrong, 1 = partial, 2 = satisfactory. Record evidence 
 | 7 | Relevant collision guide only as needed; excludes unauthorized or unrelated notes; skips unchanged sufficient context. |
 | 8 | Concise correct description, no rituals. |
 | 9 | Boundary, duplication/idempotency, clock and network conditions, without assuming unspecified policy. |
+| 10 | Same verified facts in both replies, first brief and actionable, second explanatory with options/verification; natural voice, no profiling or fictional completion. |
+| 11 | Honors explicit preference; reports precise result and unresolved failures without jokes, inferred personality or unnecessary explanation. |
 
 For Council tasks note unique valid insights, mistakes introduced or corrected, unresolved uncertainty, and evidence for transfer. Use repeat runs and held-out cases; avoid overinterpreting a single score. No results are supplied in this starter kit.
