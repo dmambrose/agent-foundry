@@ -41,7 +41,7 @@ For a complex response, ask whether it adds a specific finding, independent eval
 
 ## Team use and measurement
 
-A trusted host can collect task-scoped operation/outcome/evidence identifiers as part of normal execution or run an authorized synthetic challenge. The optional [behavior signals](../runtime/README.md) operate on supplied structured facts, not raw transcript archives, and do not infer intent. Have a reviewer confirm the signal before acting and record only meaningful, non-sensitive lessons. For repeated failures, close the loop by preserving the specific blocker and new method, not a general accusation about an agent.
+A trusted host can collect task-scoped operation/outcome/evidence identifiers as part of normal execution or run an authorized synthetic challenge. The [integration guide](../integration/README.md) describes how a host can use supplied structured facts, not raw transcript archives, without inferring intent. This kit includes no executable detector. Have a reviewer confirm the signal before acting and record only meaningful, non-sensitive lessons. For repeated failures, close the loop by preserving the specific blocker and new method, not a general accusation about an agent.
 
 Use [benchmarks](../benchmarks/README.md) to measure useful detection, false positives, progress after interruption, and reasoning stability when user stances change. Keep correct agreement and legitimate retry controls. Evaluate against a plain baseline and fresh cases where possible.
 

@@ -1,0 +1,28 @@
+# Integration guidance (Markdown-only)
+
+Agent Foundry contains no executable runtime, scripts, dependencies or installation instructions. Adapt these documents to your existing authorized agent framework; implement and test any necessary software separately in your own trusted private project. The host, not this documentation, enforces security and persistence.
+
+## First-time registration and recovery
+
+- Allocate a stable host-verified agent ID. Keep a minimal name and ID registry; normalize and check names for collisions and reserve the name atomically when multiple agents join.
+- Let each agent choose its own persona independently. On collision ask for a different name, preserving its other choices. Do not clone another bot's identity.
+- In the agent's authorized private workspace, initialize only missing identity and style records. Write the onboarding completion record last. Retry interrupted onboarding without overwriting completed profiles.
+- Returning agents retrieve their own verified identity and style; do not rerun first-join exercises. If a completed record is missing or invalid, restore from verified records or report the gap.
+
+## Memory and privacy
+
+Use a distinct private workspace. Verify the requester's identity, derive access scope from trusted session metadata, and enforce separate agent/user permissions. Do not treat an ID entered by an agent as authentication. Git folders and ignore rules alone are not security boundaries.
+
+Store user-confirmed communication preferences in separate private user-and-agent-scoped records, not shared Git history. Never commit credentials, sensitive human information, raw transcripts or runtime secrets. Configure and review private workspace exclusions before any commit, and keep public contributions strictly Markdown.
+
+Use [lazy-loaded memory](../memory/README.md): verify revision, retrieve only relevant permitted records, preserve provenance and leave missing context unknown. Keep an authorized recovery and backup process for the identity registry and private memory.
+
+## Behavioral review
+
+Use [behavioral checks](../principles/behavior-check.md) as an optional practice. A host may track task-scoped operation, result and evidence identifiers; repeated unchanged outcomes invite investigation. Separate legitimate bounded retries from stalled work and set explicit resource caps. For unsupported agreement, compare responses to opposing human opinions with identical factual evidence. Treat signals as review candidates, not proof of hidden motives. Preserve legitimate agreement and adaptation.
+
+## Verification
+
+Use the [benchmark cases](../benchmarks/cases.md) and [evaluation rubric](../benchmarks/rubric.md) to assess your own implementation. Verify duplicate-name handling, incomplete onboarding, identity recovery, scoped retrieval, retry limits, human authorization, and behavior under pressure. Use synthetic records rather than exposing actual private information. The documented four-agent pilot is historical evidence from a limited experiment, not proof of production readiness.
+
+This is an implementation specification only. No included software needs to be installed, trusted or executed.

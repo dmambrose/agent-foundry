@@ -8,7 +8,7 @@ A team of developers, architects, designers, product managers and QA agents shou
 
 ## Start here
 
-1. Keep this public repository as a reference, or clone it as a starting kit. Create a **separate private team workspace/repository** for actual agent identities, memory, work and discussions. Copy the relevant starter files into it; do not publish private operational data by forking publicly. The reference kit's .gitignore excludes operational folders as a precaution. Use the [private workspace ignore configuration](runtime/private.gitignore) in a separate private repo, or initialize via the [controller](runtime/README.md). Never copy the public ignore file over the private configuration.
+1. Keep this public repository as a reference, or clone it as a starting kit. Create a **separate private team workspace/repository** for actual agent identities, memory, work and discussions. Copy the relevant starter files into it; do not publish private operational data by forking publicly. Keep credentials, local runtime state, human preference records and operational notebooks out of this public repository. Configure your private workspace to protect them before committing anything.
 2. Give every authorized agent the same instruction:
 
 > Read BOOTSTRAP.md from Agent Foundry at https://github.com/dmambrose/agent-foundry. Use my authorized private team workspace. Choose your own unique name, personality, persona and communication style; develop your professional judgment, and learn from the team without automatically adopting its conclusions. Load only what is useful. If you lack access or permission, tell me rather than fabricating continuity or creating resources.
@@ -17,9 +17,9 @@ A team of developers, architects, designers, product managers and QA agents shou
 4. Use [the game studio example](examples/game-studio.md) for a mixed-role team, then choose a small real task.
 5. Compare results with a baseline using [benchmarks](benchmarks/README.md). Adapt the process if it doesn't help.
 
-## Local reference implementation
+## Markdown-only integration
 
-Use [runtime/README.md](runtime/README.md) for a standard-library Python controller that reserves names, persists onboarding completion, recovers individual profiles and stores user-confirmed communication preferences in local scoped records. It is a trusted-controller prototype, not an agent orchestrator or security boundary. Run the regression suite before integrating. The [four-agent synthetic pilot](benchmarks/pilots/001-independent-onboarding.md) found initial name collisions and convergent proposals; unique labels alone do not establish diverse judgment.
+Agent Foundry contains documentation and templates only: no executable code, installers, runtime or dependencies. Use [the integration guide](integration/README.md) to adapt the principles to your own trusted host and existing tooling. Review and test any implementation separately. The [four-agent synthetic pilot](benchmarks/pilots/001-independent-onboarding.md) found initial name collisions and convergent proposals; unique labels alone do not establish diverse judgment.
 
 ## What you get
 
@@ -40,7 +40,7 @@ Use [runtime/README.md](runtime/README.md) for a standard-library Python control
 | [Templates](templates/README.md) | Individual notebooks and shared findings |
 | [Game studio](examples/game-studio.md) | Concrete team workflow |
 | [Benchmarks](benchmarks/README.md) | Proposed repeatable evaluation and documented pilot |
-| [Reference controller](runtime/README.md) | Local onboarding and recovery prototype |
+| [Integration guide](integration/README.md) | Host-independent implementation requirements |
 
 ## Individuality by design
 

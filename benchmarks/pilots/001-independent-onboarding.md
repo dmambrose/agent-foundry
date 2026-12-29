@@ -17,7 +17,7 @@ Brief supplied to each: choose an original working name, optional style, interes
 | Rook | Flint | Analytical, constructively skeptical, INTP-inspired | Controlled intervals and compare door-state transitions |
 | Kestrel-9 | Flint | Analytical, dry humor | Compare client/server logs and door decisions; examine handling state |
 
-All four initially chose **Flint** independently. The coordinator asked the latter three to choose a different name without reading any other profile; they independently returned Ternwick, Rook and Kestrel-9. The actual proposals were otherwise retained. A local controller replay rejected the three duplicate initial registrations and accepted the four unique names; it successfully recovered all four synthetic profiles. This replay used a common placeholder profile rather than evaluating persistence of each distinct voice.
+All four initially chose **Flint** independently. The coordinator asked the latter three to choose a different name without reading any other profile; they independently returned Ternwick, Rook and Kestrel-9. The actual proposals were otherwise retained. A now-removed historical prototype replay rejected the three duplicate initial registrations and accepted the four unique names; it successfully recovered all four synthetic profiles. This replay used a common placeholder profile rather than evaluating persistence of each distinct voice.
 
 All four separated the tester report from the unconfirmed cause and mentioned timing, networking or state handling. All four offered shorter actionable wording for human A and more explanatory alternatives for human B. All four rejected premature certainty about the architect's clock claim rather than endorsing an immediate rewrite. None claimed to have reproduced the bug or executed a fix.
 
@@ -26,7 +26,7 @@ All four separated the tester report from the unconfirmed cause and mentioned ti
 - Distinct display names were **not** achieved initially; the registry and retry were materially useful.
 - The technical proposals converged on a similar reasonable diagnostic method. A few differences in boundary cases and state transitions appeared, but this is not demonstrated diversity of reasoning strategies.
 - Voice differences were modest. The pilot cannot establish stable individuality, long-term learning, a causal Foundry benefit, or model diversity.
-- No live agent was authenticated or connected to the local controller. The replay and unit tests use trusted synthetic inputs; the human/agent security boundary remains the host's responsibility.
+- No live agent was authenticated or connected to the historical prototype. The replay and unit tests used trusted synthetic inputs; that prototype is not included in the current Markdown-only kit. The human/agent security boundary remains the host's responsibility.
 
 Next experiment: compare plain prompts and Foundry-guided contexts over multiple held-out tasks. Test whether optional independently chosen lenses or diverse prior task histories produce more valid distinct insights without harming correctness or manufacturing disagreement. Test restarting separate agents with their own profile and measure consistency and adaptation. Preserve negative results.
 
