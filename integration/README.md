@@ -29,6 +29,8 @@ Verify with synthetic tests: assigned specialist focuses on the task; unassigned
 
 For a runnable-in-your-own-host procedure and coordinator prompt, use [peer collaboration instructions](peer-collaboration.md). The [specialist handoff pilot](../benchmarks/pilots/002-specialist-peer-handoff.md) documents actual peer messaging and serialized synthetic replay, not a production implementation.
 
+For collaborative tasks, appoint an accountable task-scoped leader. See [team leadership](team-leadership.md) for appointment, minimal task-state records, on-demand reporting, targeted status queries and an optional future asynchronous dashboard. Keep passive human-only monitoring distinct from active coordination; no automatic agent polling or scheduling.
+
 ## Behavioral review
 
 Use [behavioral checks](../principles/behavior-check.md) as an optional practice. A host may track task-scoped operation, result and evidence identifiers; repeated unchanged outcomes invite investigation. Separate legitimate bounded retries from stalled work and set explicit resource caps. For unsupported agreement, compare responses to opposing human opinions with identical factual evidence. Treat signals as review candidates, not proof of hidden motives. Preserve legitimate agreement and adaptation.

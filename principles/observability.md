@@ -34,6 +34,8 @@ A human-facing status update may be shown directly by the host or dashboard with
 - If the two failures block release, send a distinct BLOCK to the responsible owner with the failed test IDs, outcome and decision needed. If a question about acceptance arises, send a Q to Product. Neither is sent via the log. The owner can open the exact diagnostics if needed.
 - A normal successful run stays passive unless a deliverable, decision or scheduled report actually requires communication.
 
+For multiple cooperating agents, the appointed leader can consolidate status on explicit human request; use verified task-state information first and ask only relevant workers for missing or stale facts. A future asynchronous dashboard may render passive snapshots directly and offer a separate ask-leader action. See [team leadership](../integration/team-leadership.md). Neither passive logging nor ordinary human viewing starts model work.
+
 ## Validate host behavior
 
 Use synthetic task events and the [benchmark cases 33–35](../benchmarks/cases.md). Confirm that tailing and reviewing human-only logs do not trigger model calls or add model-context tokens, and that questions/alerts still deliver even if logging is disabled or inaccessible. Check targeted routing, duplicates, permissions, failure delivery, selective evidence retrieval and acknowledgment. Measure actual host input/output tokens, context bytes, alert latency, task correctness and dropped critical events; distinguish unknown instrumentation from measured zero. If the host cannot separate delivery routes, report the limitation. A Markdown protocol does not itself implement a dashboard, message bus or token isolation.

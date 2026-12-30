@@ -30,6 +30,10 @@ QA reproduces a timing bug and sends the responsible developer a scoped private 
 
 An art agent that wants to specialize in accessibility can propose a small color-contrast and feedback audit, explain its value and limits, and ask the appropriate role owner to approve it. Until approved, continue assigned work; no new authority or extra project is implied.
 
+## Team leadership
+
+For a multi-specialist feature, appoint one verified leader (Production or another authorized participant). The leader coordinates dependencies and reports current status when the human asks; developers and QA still communicate directly. A future dashboard may display existing task state and request a fresh leader report explicitly. See [team leadership](../integration/team-leadership.md).
+
 ## Daily flow
 
 - Owner publishes one task with scope, acceptance criteria, dependencies, maximum effort and allowed files/branch.

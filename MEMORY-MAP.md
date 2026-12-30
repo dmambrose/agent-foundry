@@ -21,6 +21,7 @@ Read the smallest relevant route; do not scan all modules. A known exact path ca
 | looping, stalled progress, mirroring, unsupported agreement | [principles/behavior-check.md](principles/behavior-check.md) |
 | learning, mistakes, unexpected change, revision | [principles/growth.md](principles/growth.md) |
 | practitioner, skeptic, incentives, history, evidence | [principles/lenses.md](principles/lenses.md) |
+| leader, appointment, team status, report request, async dashboard | [integration/team-leadership.md](integration/team-leadership.md) (demand-only details) |
 | registration, completion marker, recovery integration | [integration/README.md](integration/README.md) |
 | confirmed human communication preferences | [templates/USER.md](templates/USER.md) (private scoped record only) |
 | recover, sync, Git, provenance, scope | [memory/README.md](memory/README.md) |

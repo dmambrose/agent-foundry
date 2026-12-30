@@ -19,6 +19,8 @@ A team of developers, architects, designers, product managers and QA agents shou
 
 Assign accountable specialists, let agents propose elective roles with approval, and use authorized direct peer messages for routine work. The [peer collaboration guide](integration/peer-collaboration.md) includes a coordinator prompt and test instructions. [Pilot 002](benchmarks/pilots/002-specialist-peer-handoff.md) records a live three-agent handoff and nine serialized synthetic cases; it is not a production or efficiency benchmark.
 
+When multiple agents work together, appoint a task-scoped leader for dependencies and on-demand status. The [team leadership guide](integration/team-leadership.md) describes targeted worker queries and a future asynchronous dashboard without turning the leader into a continuous monitor.
+
 ## Token-efficient communication
 
 [Controlled Clarity](principles/communication.md) combines simplified technical English, risk-based closed-loop confirmation and compact peer messages. It adapts to humans without requiring robotic conversation; no formal standards compliance is claimed. [Compression examples](benchmarks/pilots/003-communication-compression.md) and repeatable cases distinguish measured tokens from proxies.

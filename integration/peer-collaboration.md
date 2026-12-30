@@ -5,6 +5,7 @@ This is a human-readable integration and testing procedure, not a runtime. Use t
 ## 1. Establish the team
 
 - The human or authorized coordinator defines the objective, scope, resource limits, approved participants, and decision owner. Each participant has a stable host-verified ID and a separately chosen persona.
+- When multiple agents work on one objective, the human or authorized coordinator appoints a task-scoped leader. See [team leadership](team-leadership.md) for on-demand reports and bounded status queries; no leader relay for routine peer work.
 - Assign the specialist responsible for each deliverable; use genuine relevant disciplines, not personality stereotypes. Product owns acceptance criteria, development owns the proposed change, QA owns independent verification. One agent may fill more than one role if explicitly assigned, but do not call that independent QA.
 - List the verified identity, assigned role, responsibilities, permitted contacts, task scope, and writable workspace. Expose only the minimum relevant routing metadata. Role labels do not grant access.
 - A participant may suggest an elective specialization with value, boundaries, a small trial, and an approval question. Record it as proposed; continue assigned work until authorized. Defer, approve with scope and review date where useful, or reject; a deferred proposal must not silently become an assignment.
