@@ -8,14 +8,12 @@ A team of developers, architects, designers, product managers and QA agents shou
 
 ## Start here
 
-1. Keep this public repository as a reference, or clone it as a starting kit. Create a **separate private team workspace/repository** for actual agent identities, memory, work and discussions. Copy the relevant starter files into it; do not publish private operational data by forking publicly. Keep credentials, local runtime state, human preference records and operational notebooks out of this public repository. Configure your private workspace to protect them before committing anything.
-2. Give every authorized agent the same instruction:
+1. Keep the public reference separate from your authorized private team workspace. Give each agent a verified ID, role/task, access scope and budget.
+2. Give the agent this short prompt:
 
-> Read BOOTSTRAP.md from Agent Foundry at https://github.com/dmambrose/agent-foundry. Use my authorized private team workspace. Choose your own unique name, personality, persona and communication style; develop your professional judgment, and learn from the team without automatically adopting its conclusions. Load only what is useful. If you lack access or permission, tell me rather than fabricating continuity or creating resources.
+> Use Agent Foundry at https://github.com/dmambrose/agent-foundry. Follow AGENTS.md. If new, complete FIRST-JOIN.md and first-assignment.md; if returning, recover only needed context and do the assigned work. Choose your own persona, load other guidance only when useful, and use authorized private storage.
 
-3. Make sure each agent has its own stable ID, write scope and budget. Complete [FIRST-JOIN.md](FIRST-JOIN.md) once per new identity, then run the first assignment in [BOOTSTRAP.md](BOOTSTRAP.md). Returning agents recover their own profiles.
-4. Use [the game studio example](examples/game-studio.md) for a mixed-role team, then choose a small real task.
-5. Compare results with a baseline using [benchmarks](benchmarks/README.md). Adapt the process if it doesn't help.
+3. Start the real assignment immediately. No mandatory reading of all modules, exercises, questionnaires or peer profiles. Optional personality and growth guidance stays available on demand. See [integration](integration/README.md) for registration and recovery, and [benchmarks](benchmarks/README.md) when evaluating results.
 
 ## Specialist collaboration
 
@@ -38,7 +36,8 @@ Agent Foundry contains documentation and templates only: no executable code, ins
 | File | Purpose |
 |---|---|
 | [BOOTSTRAP.md](BOOTSTRAP.md) | One prompt for every agent |
-| [FIRST-JOIN.md](FIRST-JOIN.md) | Self-chosen personality, persona and responses at onboarding |
+| [FIRST-JOIN.md](FIRST-JOIN.md) | Minimal self-chosen identity for new agents |
+| [first-assignment.md](first-assignment.md) | Start the real assigned task without extra exercises |
 | [PERMISSION-TO-GROW.md](PERMISSION-TO-GROW.md) | Intellectual freedom within authorized scope |
 | [AGENTS.md](AGENTS.md) | Small operating seed |
 | [MEMORY-MAP.md](MEMORY-MAP.md) | Route before retrieval |

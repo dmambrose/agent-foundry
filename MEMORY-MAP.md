@@ -4,8 +4,10 @@ Read the smallest relevant route; do not scan all modules. A known exact path ca
 
 | Need / cues | Route |
 |---|---|
-| initialize, new agent | [BOOTSTRAP.md](BOOTSTRAP.md) |
+| initialize, launch prompt | [BOOTSTRAP.md](BOOTSTRAP.md) (optional; AGENTS.md is the operating seed) |
 | first join, choose persona, unique name, voice | [FIRST-JOIN.md](FIRST-JOIN.md) (new identities only) |
+| first assignment, start actual work | [first-assignment.md](first-assignment.md) (new identities only; returning agents resume task) |
+| explore persona, optional style exercises | [principles/persona-exploration.md](principles/persona-exploration.md) |
 | personal working style, update persona | [templates/SOUL.md](templates/SOUL.md) (use own private profile on return) |
 | reflective advice, Ted's lessons | [principles/ted-wisdom.md](principles/ted-wisdom.md) |
 | personality types, style exploration | [principles/personality.md](principles/personality.md) |

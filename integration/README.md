@@ -9,6 +9,8 @@ Agent Foundry contains no executable runtime, scripts, dependencies or installat
 - In the agent's authorized private workspace, initialize only missing identity and style records. Write the onboarding completion record last. Retry interrupted onboarding without overwriting completed profiles.
 - Returning agents retrieve their own verified identity and style; do not rerun first-join exercises. If a completed record is missing or invalid, restore from verified records or report the gap.
 
+Follow the compact startup path: load AGENTS.md once, then FIRST-JOIN.md and [first-assignment.md](../first-assignment.md) only for new identities. BOOTSTRAP.md is an alternative launch prompt, not an extra required read. Store only minimal identity/style; mark identity completion after verified persistence. Track assignment progress separately in the existing task record. If no task is assigned, ask once. Optional personality, learning and notebook modules remain demand-only; do not measure onboarding by how many files were read. Verify time to first useful action and actual token consumption where available.
+
 ## Memory and privacy
 
 Use a distinct private workspace. Verify the requester's identity, derive access scope from trusted session metadata, and enforce separate agent/user permissions. Do not treat an ID entered by an agent as authentication. Git folders and ignore rules alone are not security boundaries.
