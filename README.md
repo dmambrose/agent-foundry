@@ -40,6 +40,7 @@ Agent Foundry contains documentation and templates only: no executable code, ins
 | [Templates](templates/README.md) | Individual notebooks and shared findings |
 | [Game studio](examples/game-studio.md) | Concrete team workflow |
 | [Benchmarks](benchmarks/README.md) | Proposed repeatable evaluation and documented pilot |
+| [Individuality research](benchmarks/individuality-research.md) | Shared research priority: persona versus experience, continuity and resistance to conformity |
 | [Integration guide](integration/README.md) | Host-independent implementation requirements |
 
 ## Individuality by design

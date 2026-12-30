@@ -22,6 +22,7 @@ Read the smallest relevant route; do not scan all modules. A known exact path ca
 | compare views, critique, shared decision | [council/README.md](council/README.md) |
 | write a notebook or discovery | [templates/README.md](templates/README.md) |
 | game teams, task interfaces | [examples/game-studio.md](examples/game-studio.md) |
+| individuality research, reasoning diversity, memory influence, reversal experiments | [IR-001](benchmarks/individuality-research.md) (explicit research only) |
 | test, transfer, baseline, score | [benchmarks/README.md](benchmarks/README.md) |
 
 In a private team workspace, add a compact team-specific index of individual notebooks, shared findings and project-local maps. Stable IDs, paths, short triggers, access scope and version are enough. Don't preload content, hidden tests, peer solutions or unrelated projects. For large categories use child indexes; resolve known scopes directly. When the current revision cannot be verified, say so and use available context conservatively.
