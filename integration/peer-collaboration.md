@@ -26,6 +26,8 @@ If direct transport is not available, write a unique addressed private handoff a
 
 Use [Controlled Clarity](../principles/communication.md) for compact typed messages, risk-based readback, and transport choices. Combine routine acknowledgments with useful replies; never make ACK-to-ACK loops. Measure the entire exchange, including context and retries, not isolated packet length.
 
+Batch related authorized operations where useful using [batch execution](../principles/batch-execution.md). Peers send compact verified outcomes and scoped failure details, not full logs. Do not hide blockers or use a batch to bypass decisions.
+
 ## 3. Launch prompt (paste into an authorized coordinator)
 
 > Use this repository as instructions only. Assign the authorized participants specialist roles appropriate to the work, keeping their individual personas. Let them produce role-specific deliverables and independently verify important results. Use actual direct agent-to-agent messaging for in-scope questions, evidence and acknowledgments when the host supports it; otherwise use a private asynchronous handoff and state what is unconfirmed. Require approval before adopting elective specializations or expanding scope. Keep the human out of routine relays, but escalate unresolved dependencies and consequential decisions to the owner. Capture a compact record of actual results, constraints and failures. Never invent messages, actions or permissions. Start with the synthetic pilot below before relying on the process in production.

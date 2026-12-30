@@ -25,6 +25,8 @@ Assign accountable specialists, let agents propose elective roles with approval,
 
 [Controlled Clarity](principles/communication.md) combines simplified technical English, risk-based closed-loop confirmation and compact peer messages. It adapts to humans without requiring robotic conversation; no formal standards compliance is claimed. [Compression examples](benchmarks/pilots/003-communication-compression.md) and repeatable cases distinguish measured tokens from proxies.
 
+Use [batch execution](principles/batch-execution.md) to group related authorized work and filter results before they reach model context. Choose TypeScript/JavaScript, Bash, PowerShell or existing tools as appropriate; return compact verified results, not raw output. No scripts are included in this repository.
+
 ## Markdown-only integration
 
 Agent Foundry contains documentation and templates only: no executable code, installers, runtime or dependencies. Use [the integration guide](integration/README.md) to adapt the principles to your own trusted host and existing tooling. Review and test any implementation separately. The [four-agent synthetic pilot](benchmarks/pilots/001-independent-onboarding.md) found initial name collisions and convergent proposals; unique labels alone do not establish diverse judgment.

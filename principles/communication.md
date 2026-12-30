@@ -65,6 +65,8 @@ Issuer: CONFIRM M7: readback matches; proceed only if existing authorization cov
 - Failed delivery: use the approved private fallback and mark awaiting acknowledgment; if none exists, return the blocker. Preserve current access scope. Never claim receipt just because a message was written.
 - Human reporting: return result, evidence, important blockers and decisions requiring the human. No routine routing through a human or coordinator if a permitted direct path exists. Preserve independent Council phases and owner decisions. Agents can retain distinct working styles; packet structure does not require identical personalities.
 
+For repetitive authorized work, use [batch execution](batch-execution.md): aggregate and filter raw tool results before they reach model context; send the smallest useful result, relevant verification and errors. Do not suppress material failure evidence or omit required confirmation.
+
 ## Transport selection
 
 1. Same host: use its existing authenticated agent messaging first. Reuse message IDs, task links and receipts. 
