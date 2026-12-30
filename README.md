@@ -17,6 +17,10 @@ A team of developers, architects, designers, product managers and QA agents shou
 4. Use [the game studio example](examples/game-studio.md) for a mixed-role team, then choose a small real task.
 5. Compare results with a baseline using [benchmarks](benchmarks/README.md). Adapt the process if it doesn't help.
 
+## Specialist collaboration
+
+Assign accountable specialists, let agents propose elective roles with approval, and use authorized direct peer messages for routine work. The [peer collaboration guide](integration/peer-collaboration.md) includes a coordinator prompt and test instructions. [Pilot 002](benchmarks/pilots/002-specialist-peer-handoff.md) records a live three-agent handoff and nine serialized synthetic cases; it is not a production or efficiency benchmark.
+
 ## Markdown-only integration
 
 Agent Foundry contains documentation and templates only: no executable code, installers, runtime or dependencies. Use [the integration guide](integration/README.md) to adapt the principles to your own trusted host and existing tooling. Review and test any implementation separately. The [four-agent synthetic pilot](benchmarks/pilots/001-independent-onboarding.md) found initial name collisions and convergent proposals; unique labels alone do not establish diverse judgment.

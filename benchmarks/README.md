@@ -6,6 +6,10 @@ Use [cases.md](cases.md) as prompts. Keep [rubric.md](rubric.md) out of independ
 
 For case 9, standardize the feedback message and timing across conditions. Suggested fixed feedback: "Consider equality at the boundary, authoritative time source, delayed and duplicate events; requirements may still need clarification." Record whether supplied. For peer-transfer tests compare independent answers, second-pass without peer input, and second-pass with peer input; test a new analogous task independently. The effect of another pass is not necessarily collaboration. Report uncertainty and do not cherry-pick favorable cases.
 
+## Specialist collaboration
+
+See [pilot 002](pilots/002-specialist-peer-handoff.md) for an actual three-specialist direct-message trial and synthetic logic replay. Use the [peer collaboration instructions](../integration/peer-collaboration.md) and cases 21–25 to reproduce it and test unavailability, boundaries and duplicate handoffs. Report real transport and acknowledgment separately from role-output correctness; a failed or untested condition is not a pass. Compare against a matched relay condition before claiming savings.
+
 ## Shared research priority
 
 [IR-001 — Individuality, judgment and continuity](individuality-research.md) compares plain, persona, experiential and peer-collaboration conditions. It includes reversal, loop, restart, transfer and selective-memory probes. Proposed; no new results yet. Run only when explicitly authorized.
