@@ -24,6 +24,12 @@ Give all relevant agents the same brief, independently. Product might ask whethe
 
 After independent submissions, compare evidence and choose a minimal approved change. Test 1.99 s, 2.00 s and 2.01 s under the documented inclusive/exclusive rule, simulate latency and duplicate inputs, verify clear feedback, and keep the original regression case. Product/design decide the rule and acceptance criteria; architecture/development implement; QA checks it independently. Escalate ambiguous requirements, do not silently decide them.
 
+## Example: a direct specialist handoff
+
+QA reproduces a timing bug and sends the responsible developer a scoped private message: "Door-17; reproduction at the 2.00 s boundary; build revision and reproduction steps linked; please verify whether timestamp comparison is inclusive." The developer acknowledges and replies with the actual test evidence and proposed fix. QA independently retests it; product decides an ambiguous requirement if needed. No human relay is necessary for permitted routine messages. If no live peer route exists, use a unique private handoff record and mark it awaiting acknowledgment.
+
+An art agent that wants to specialize in accessibility can propose a small color-contrast and feedback audit, explain its value and limits, and ask the appropriate role owner to approve it. Until approved, continue assigned work; no new authority or extra project is implied.
+
 ## Daily flow
 
 - Owner publishes one task with scope, acceptance criteria, dependencies, maximum effort and allowed files/branch.

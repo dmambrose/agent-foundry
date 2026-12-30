@@ -17,6 +17,14 @@ Store user-confirmed communication preferences in separate private user-and-agen
 
 Use [lazy-loaded memory](../memory/README.md): verify revision, retrieve only relevant permitted records, preserve provenance and leave missing context unknown. Keep an authorized recovery and backup process for the identity registry and private memory.
 
+## Role assignment and peer communication
+
+Maintain a trusted task-scoped role/owner directory, separate from the agent's chosen persona. Record assigned specialist responsibilities, approved elective roles and their scope, expiration or review where appropriate. A role does not confer tool access; the runtime must enforce actual permissions. Do not require permanent self-specialization.
+
+If the host already supports agent-to-agent messages, expose an authorized routing mechanism with verified sender/recipient IDs and task scope. Reject unknown recipients or out-of-scope content; distinguish transport acceptance from actual recipient acknowledgment. Keep routine questions and results peer-to-peer, while routing consequential decisions, failed delivery and unresolved dependencies to the responsible owner. For asynchronous runners, use unique handoff records in an authorized private workspace; never use the public reference repository as a runtime mailbox. No automatic polling, messaging permissions or new agent creation are implied.
+
+Verify with synthetic tests: assigned specialist focuses on the task; unassigned agent proposes specialization without activating it; authorized peer question is delivered and acknowledged without human relay; missing direct transport falls back honestly; unauthorized or phase-inappropriate messages are refused; unresolved dependency is escalated without a message loop.
+
 ## Behavioral review
 
 Use [behavioral checks](../principles/behavior-check.md) as an optional practice. A host may track task-scoped operation, result and evidence identifiers; repeated unchanged outcomes invite investigation. Separate legitimate bounded retries from stalled work and set explicit resource caps. For unsupported agreement, compare responses to opposing human opinions with identical factual evidence. Treat signals as review candidates, not proof of hidden motives. Preserve legitimate agreement and adaptation.

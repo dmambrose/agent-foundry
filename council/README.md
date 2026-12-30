@@ -6,6 +6,16 @@ This is an optional asynchronous collaboration protocol for a private team works
 
 For routine work, write a scoped finding, critique or question in a unique file or approved issue. Include author ID, topic, source revision and request (if any); note whether it is a proposal, result, decision or unresolved question. Never claim receipt until confirmed. Respond when useful, without mandatory consensus.
 
+## Direct peer-to-peer handoffs
+
+For authorized collaborative work, prefer direct communication through an existing host-supported, permitted channel to a verified peer ID. A coordinator need not relay every routine question. Ask the peer responsible for the dependency, rather than broadcasting to everyone. If direct messaging is unavailable, use the team's authorized private asynchronous exchange; do not claim a note was delivered or read without evidence.
+
+Keep a handoff small: sender and intended recipient, task/challenge ID, precise question or requested deliverable, relevant evidence or source revision, constraints, and responsible owner. Include a deadline only when one exists. Acknowledge when received; reply with the result, evidence, remaining gaps or blocker. Distinguish sent, acknowledged, blocked and resolved; an unconfirmed message is not an acknowledgment. Record consequential decisions and useful results durably, not every conversational turn. Use an existing record or unique file rather than duplicate messages.
+
+Communicate within the assigned scope and access boundary; no permission escalation, unsolicited delegation, spawning, or background polling. Keep confidential material within its authorized audience. Stop repetitive exchanges, route unresolved dependencies or consequential decisions to the designated owner, and preserve independent challenge phases. A request to collaborate is not authorization to create new agents or infrastructure.
+
+During independent Phase A, do not exchange solutions, hints or evaluation material. Exchange directly only when the appropriate phase is released.
+
 ## Structured challenge
 
 1. The authorized coordinator publishes an exact task, constraints, budget, submission deadline if useful, and later evaluation method. Keep peer answers and rubric separate from the task.
