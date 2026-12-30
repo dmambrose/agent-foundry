@@ -14,6 +14,10 @@ See [pilot 002](pilots/002-specialist-peer-handoff.md) for an actual three-speci
 
 [Pilot 003](pilots/003-specialist-comparison-partial.md) records completed direct handoffs and an interrupted coordinator-relay condition; no comparative efficiency result. [Compression examples](pilots/003-communication-compression.md) count characters and words, not model tokens. Use cases 26–29 to evaluate controlled language, risk-based confirmation and actual full-exchange token use under matched conditions.
 
+## Minimal onboarding
+
+[Pilot 004](pilots/004-minimal-onboarding.md) compares pinned old and new instructions on one matched synthetic QA task. Both passed 6/6 revised fixtures; the new agent retrieved 82.4% fewer instruction characters in that run. Actual full-task tokens were unavailable, and timing boundaries differed, so no token or speed savings are claimed. Repeat cases 36–38 using aligned measurements and actual host token accounting.
+
 ## Shared research priority
 
 [IR-001 — Individuality, judgment and continuity](individuality-research.md) compares plain, persona, experiential and peer-collaboration conditions. It includes reversal, loop, restart, transfer and selective-memory probes. Proposed; no new results yet. Run only when explicitly authorized.
