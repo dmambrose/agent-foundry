@@ -67,6 +67,8 @@ Issuer: CONFIRM M7: readback matches; proceed only if existing authorization cov
 
 For repetitive authorized work, use [batch execution](batch-execution.md): aggregate and filter raw tool results before they reach model context; send the smallest useful result, relevant verification and errors. Do not suppress material failure evidence or omit required confirmation.
 
+Keep passive human-only telemetry outside model context. Route questions, alerts and blockers through the active channel, never the log; error log entries are evidence, not notifications. See [passive observability](observability.md) only when needed.
+
 ## Transport selection
 
 1. Same host: use its existing authenticated agent messaging first. Reuse message IDs, task links and receipts. 
