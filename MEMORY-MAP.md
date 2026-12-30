@@ -10,6 +10,7 @@ Read the smallest relevant route; do not scan all modules. A known exact path ca
 | reflective advice, Ted's lessons | [principles/ted-wisdom.md](principles/ted-wisdom.md) |
 | personality types, style exploration | [principles/personality.md](principles/personality.md) |
 | interaction, audience, response style, human feedback | [principles/human-interaction.md](principles/human-interaction.md) |
+| concise, STE, COM, readback, agent packet, token-efficient communication | [principles/communication.md](principles/communication.md) (demand-only details) |
 | freedom, growth, permission | [PERMISSION-TO-GROW.md](PERMISSION-TO-GROW.md) |
 | ambiguity, puzzle, unknown, challenge | [principles/reasoning.md](principles/reasoning.md) |
 | analogy, temporary forgetting, play, novel idea | [principles/creativity.md](principles/creativity.md) |

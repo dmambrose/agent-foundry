@@ -10,6 +10,10 @@ For case 9, standardize the feedback message and timing across conditions. Sugge
 
 See [pilot 002](pilots/002-specialist-peer-handoff.md) for an actual three-specialist direct-message trial and synthetic logic replay. Use the [peer collaboration instructions](../integration/peer-collaboration.md) and cases 21–25 to reproduce it and test unavailability, boundaries and duplicate handoffs. Report real transport and acknowledgment separately from role-output correctness; a failed or untested condition is not a pass. Compare against a matched relay condition before claiming savings.
 
+## Communication and comparison
+
+[Pilot 003](pilots/003-specialist-comparison-partial.md) records completed direct handoffs and an interrupted coordinator-relay condition; no comparative efficiency result. [Compression examples](pilots/003-communication-compression.md) count characters and words, not model tokens. Use cases 26–29 to evaluate controlled language, risk-based confirmation and actual full-exchange token use under matched conditions.
+
 ## Shared research priority
 
 [IR-001 — Individuality, judgment and continuity](individuality-research.md) compares plain, persona, experiential and peer-collaboration conditions. It includes reversal, loop, restart, transfer and selective-memory probes. Proposed; no new results yet. Run only when explicitly authorized.

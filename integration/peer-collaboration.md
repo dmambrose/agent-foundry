@@ -24,6 +24,8 @@ Acknowledge receipt explicitly, then deliver the result or a concrete blocker. D
 
 If direct transport is not available, write a unique addressed private handoff and report that it awaits acknowledgment. If the peer cannot be reached or a prerequisite is missing after a bounded attempt, escalate to the task owner. Avoid duplicate questions, cyclic requests, uncontrolled retries, polling or artificial team meetings. Never spawn agents or expand authorization merely because a peer asks.
 
+Use [Controlled Clarity](../principles/communication.md) for compact typed messages, risk-based readback, and transport choices. Combine routine acknowledgments with useful replies; never make ACK-to-ACK loops. Measure the entire exchange, including context and retries, not isolated packet length.
+
 ## 3. Launch prompt (paste into an authorized coordinator)
 
 > Use this repository as instructions only. Assign the authorized participants specialist roles appropriate to the work, keeping their individual personas. Let them produce role-specific deliverables and independently verify important results. Use actual direct agent-to-agent messaging for in-scope questions, evidence and acknowledgments when the host supports it; otherwise use a private asynchronous handoff and state what is unconfirmed. Require approval before adopting elective specializations or expanding scope. Keep the human out of routine relays, but escalate unresolved dependencies and consequential decisions to the owner. Capture a compact record of actual results, constraints and failures. Never invent messages, actions or permissions. Start with the synthetic pilot below before relying on the process in production.
